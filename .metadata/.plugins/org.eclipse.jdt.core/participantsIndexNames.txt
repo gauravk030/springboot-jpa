@@ -1,0 +1,19 @@
+INDEX VERSION 1.134
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3813935830.index
+\springboot-transaction-annotation\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\2123650070.index
+\springboot-with-nativequery_safe\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\4197325599.index
+\springboot-with-safe_nativequery\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1987919015.index
+\springboot-with-transaction\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3244829422.index
+\springboot-with-nativequery\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\3462483768.index
+\springboot-with-cache\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1733728483.index
+\springboot-with-Cache\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\983201317.index
+\springboot-with-hql\src\main\java
+D:\Gaurav\Study\Programs\Backend Programs\spring boot\spring boot jpa\.metadata\.plugins\org.eclipse.jst.jsp.core\jspsearch\1200154467.index
+\springboot-with-mysql\src\main\java

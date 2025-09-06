@@ -1,0 +1,54 @@
+1755070157248	Rename resource 'spring trancation.docx'
+1755071790163	Rename type 'UserController'
+1755071820205	Rename type 'UserService'
+1755071938906	Rename type 'TestController'
+1755071960995	Rename type 'OneToOneController'
+1755072015698	Rename type 'TestService'
+1755072045677	Delete element
+1755072068255	Delete element
+1755072195523	Delete element
+1755072873437	Copy compilation unit
+1755072886056	Copy compilation unit
+1755073416208	Rename type 'OneToanyMappingController'
+1755073580020	Copy compilation unit
+1755073732557	Rename type 'EmpRepository'
+1755075677632	Copy compilation unit
+1755075750824	Rename package 'com.test.repository.bidirection'
+1755075761322	Rename package 'com.test.repository.unidirection'
+1755075777470	Rename package 'com.test.repository'
+1755075846540	Move compilation unit
+1755075888543	Move compilation unit
+1755088360620	Copy package
+1755090171805	Move compilation unit
+1755090189451	Delete element
+1755090216035	Delete element
+1755090401699	Copy package
+1755090419284	Rename package 'com.test.model.bidirection.onetoone.copy'
+1755090773848	Copy package
+1755091123497	Rename type 'UserRepository'
+1755091132595	Rename type 'UserRepository'
+1755094532352	Copy compilation unit
+1755094551223	Copy package
+1755094572201	Copy package
+1755094596567	Copy compilation unit
+1755094723160	Delete elements
+1755094739090	Copy package
+1755094751677	Copy package
+1755094814415	Rename type 'Department'
+1755094827382	Rename type 'Employee'
+1755095095096	Copy compilation units
+1755095099086	Delete elements
+1755095376335	Rename compilation unit 'DempartmentRepository.java'
+1755095421441	Rename type 'EmployeeRepository'
+1755095438271	Rename type 'StudentRepository'
+1755097339813	Copy compilation unit
+1755097481918	Copy package
+1755097527631	Rename type 'Department'
+1755097541832	Rename type 'Employee'
+1755097804297	Copy package
+1755097845202	Rename type 'DempartmentRepository'
+1755098078647	Copy compilation unit
+1755100100222	Rename package 'com.test.model.unidirection.onetoone'
+1755100160626	Move compilation units
+1755100168476	Move compilation units
+1755100208991	Rename package 'com.test.model.bidirection.onetoone'

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;springboot-with-nativequery/JPA.docx&apos; to &apos;native query.docx&apos;" description="Rename resource &apos;JPA.docx&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="JPA.docx" name="native query.docx" stamp="1755707748956" updateReferences="true"/>
+</session>

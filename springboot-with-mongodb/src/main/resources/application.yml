@@ -1,0 +1,14 @@
+
+spring:
+  data:
+    mongodb:
+      database: docket
+      # username: root
+      # password: root
+      port: 27017
+      host: localhost
+
+server:
+  port: 8080
+  servlet:
+    context-path: /courtQ
